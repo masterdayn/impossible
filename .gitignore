@@ -1,4 +1,6 @@
 /dist/
+/dist-aruba/
+/dist-demo/
 __pycache__/
 *.pyc
 .DS_Store

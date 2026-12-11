@@ -2,7 +2,7 @@ from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import urlsplit,unquote
 import argparse,json,xml.etree.ElementTree as ET
-p=argparse.ArgumentParser();p.add_argument('--base-url',required=True);p.add_argument('--out',default='dist');a=p.parse_args();base=a.base_url.rstrip('/')+'/';root=Path(__file__).resolve().parents[1]/a.out
+p=argparse.ArgumentParser();p.add_argument('--base-url',required=True);p.add_argument('--out',default='dist');p.add_argument('--mirror',action='store_true');a=p.parse_args();base=a.base_url.rstrip('/')+'/';root=Path(__file__).resolve().parents[1]/a.out
 class Page(HTMLParser):
  def __init__(self):super().__init__();self.h1=0;self.lang='';self.canon=[];self.alt={};self.links=[];self.meta={};self.data=[];self.injson=False
  def handle_starttag(self,t,attrs):
@@ -31,5 +31,9 @@ for f in pages:
   assert target.exists(),(str(f),link);count+=1
 for url,q in seen.items():
  for l,v in q.alt.items():assert v in seen and seen[v].alt==q.alt,(url,v)
-ns={'s':'http://www.sitemaps.org/schemas/sitemap/0.9'};entries=ET.parse(root/'sitemap.xml').findall('s:url',ns);assert {e.find('s:loc',ns).text for e in entries}==set(seen)
-assert 'Sitemap: '+base+'sitemap.xml' in (root/'robots.txt').read_text();assert 'noindex,follow' in (root/'experience/index.html').read_text();print(f'PASS {len(seen)} localized pages, {count} internal links, reciprocal hreflang, JSON-LD, sitemap and robots')
+if a.mirror:
+ assert not (root/'sitemap.xml').exists();assert 'Sitemap:' not in (root/'robots.txt').read_text()
+else:
+ ns={'s':'http://www.sitemaps.org/schemas/sitemap/0.9'};entries=ET.parse(root/'sitemap.xml').findall('s:url',ns);assert {e.find('s:loc',ns).text for e in entries}==set(seen)
+ assert 'Sitemap: '+base+'sitemap.xml' in (root/'robots.txt').read_text()
+assert 'noindex,follow' in (root/'experience/index.html').read_text();print(f'PASS {len(seen)} localized pages, {count} internal links, reciprocal hreflang, JSON-LD, sitemap policy and robots')
