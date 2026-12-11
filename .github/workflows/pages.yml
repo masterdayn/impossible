@@ -14,26 +14,29 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v6
         with:
           node-version: '22'
       - name: Test existing engines
         run: for f in tests/*.test.js; do node "$f" || exit 1; done
       - name: Configure GitHub Pages
         id: pages
-        uses: actions/configure-pages@v5
-      - name: Build localized static website
+        uses: actions/configure-pages@v6
+      - name: Build and validate official site and Pages mirror
         env:
-          SITE_URL: ${{ steps.pages.outputs.base_url }}
+          DEMO_URL: ${{ steps.pages.outputs.base_url }}
+          SITE_URL: https://www.danilospadaro.it/impossible/
           REPO_URL: ${{ github.server_url }}/${{ github.repository }}
         run: |
-          test -n "$SITE_URL"
-          python publication/build_site.py
-          python publication/test_site.py --base-url "$SITE_URL"
+          test -n "$DEMO_URL"
+          python publication/build_site.py --out dist-aruba
+          python publication/test_site.py --base-url "$SITE_URL" --out dist-aruba
+          python publication/build_site.py --mirror
+          python publication/test_site.py --base-url "$SITE_URL" --mirror
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
