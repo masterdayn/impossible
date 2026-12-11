@@ -6,6 +6,12 @@
 
 IMPOSSIBLΞ combines nine browser experiences: procedural matter, impossible spaces, synthetic life, Chronos, a particle journey, Reality Hacker, Dream Machine, Infinite Exhibition and Experimental Physics. The nine-module original JavaScript SDK explores spatial mathematics, optics, geometry, fractals, sound, world navigation, hyperbolic geometry, fluids and particle fields. It is an experimental prototype rather than a scientific simulator or an AI model.
 
+## Official release 1.0.3
+
+- [Official website](https://www.danilospadaro.it/impossible/)
+- [Live demo on GitHub Pages](https://masterdayn.github.io/impossible/)
+- [Source repository](https://github.com/masterdayn/impossible)
+
 ## Run locally
 
 Requires Python 3 and Node.js only for building and testing. No runtime server dependencies, API keys, package installs or CDN calls.
@@ -20,28 +26,26 @@ Open <http://localhost:8000/>. Preview builds intentionally omit absolute canoni
 ## Publish on GitHub Pages
 
 1. Create a repository (suggested name `impossible`). Decide the visibility and license before making the code public. Upload the contents of this source package, including `.github/`, or push via Git.
-2. In Settings → Pages → Build and deployment choose **GitHub Actions**. The included workflow runs all eight engine test suites and validates the static site before deployment. It uses the actual Pages base URL, including the repository prefix, and inserts the repository URL into the site.
+2. In Settings → Pages → Build and deployment choose **GitHub Actions**. The included workflow runs all eight engine test suites and validates the static site before deployment. It builds and validates both the official site and the GitHub Pages mirror. The mirror keeps all navigation relative, uses the corresponding official URL in canonical and hreflang metadata, and does not emit a duplicate sitemap.
 3. Push to `main` or run the workflow manually. Open the deployment link in Actions. If you use a custom domain, set it in GitHub Pages and configure DNS before redeploying.
-4. Submit the generated `sitemap.xml` in Google Search Console and Bing Webmaster Tools after domain verification. Inspect the live pages and the origin-level `/robots.txt`.
+4. Submit only the official Aruba `sitemap.xml` in Google Search Console and Bing Webmaster Tools after domain verification. Inspect the live pages and the origin-level `/robots.txt`.
 
-Example Git commands (replace OWNER with your actual GitHub username):
+Clone the existing repository:
 
 ```sh
-git init -b main
-git add .
-git commit -m "IMPOSSIBLE 1.0.2 — Global Discovery"
-git remote add origin https://github.com/OWNER/impossible.git
-git push -u origin main
+git clone https://github.com/masterdayn/impossible.git
+cd impossible
+git pull --ff-only
 ```
 
 ## Static hosting / Aruba
 
 ```sh
-python publication/build_site.py --base-url https://YOUR-ACTUAL-DOMAIN/ --repo-url https://github.com/OWNER/impossible
-python publication/test_site.py --base-url https://YOUR-ACTUAL-DOMAIN/
+python publication/build_site.py --base-url https://www.danilospadaro.it/impossible/ --repo-url https://github.com/masterdayn/impossible
+python publication/test_site.py --base-url https://www.danilospadaro.it/impossible/
 ```
 
-Upload **the contents of `dist/`**, including directories, not only index.html. Use one primary production URL to avoid duplicates; if mirroring, redirect or canonicalize the mirror to the primary site instead of publishing both as independent canonical sites. GitHub Pages workflow defaults to its own deployed URL. For a project hosted in a subdirectory, robots.txt is effective only at the origin root; coordinate rules with the host/domain owner.
+Upload **the contents of `dist/`**, including directories, not only index.html. Use one primary production URL to avoid duplicates; if mirroring, redirect or canonicalize the mirror to the primary site instead of publishing both as independent canonical sites. The GitHub Pages workflow now uses the official Aruba URL for canonical metadata. For a project hosted in a subdirectory, robots.txt is effective only at the origin root; coordinate rules with the host/domain owner.
 
 ## International discovery
 
@@ -63,7 +67,7 @@ python publication/test_site.py --base-url https://example.com/impossible/
 
 ## License and contributing
 
-No open-source license has been selected yet. Publication of source alone is not permission to reuse or redistribute it. The owner should review rights and choose an explicit license before inviting reuse or contributions. The earlier research references are documented in SDK.md; they are references, not bundled dependencies. Report issues through the repository once it exists.
+No open-source license has been selected yet. Publication of source alone is not permission to reuse or redistribute it. The owner should review rights and choose an explicit license before inviting reuse or contributions. The earlier research references are documented in SDK.md; they are references, not bundled dependencies. Report issues through the repository.
 
 ## Limitations
 
