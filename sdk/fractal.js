@@ -1,0 +1,4 @@
+/* IMPOSSIBLE SDK / Fractal — recursive tetrahedral iterated function system */
+(function(root){'use strict';const M=root.ImpossibleSDK.math;
+function tetrahedron(order=3,seed=1){order=M.clamp(Math.trunc(order),0,5);const vertices=[],faces=[],edges=[],rand=M.random(seed),angle=rand()*Math.PI*2,c=Math.cos(angle),s=Math.sin(angle);const corners=[[0,1.42,0],[-1.28,-.48,-.74],[1.28,-.48,-.74],[0,-.48,1.48]];function leaf(p){let k=vertices.length;for(let [x,y,z] of p)vertices.push([x*c-z*s,y,x*s+z*c]);for(const f of [[0,1,2],[0,2,3],[0,3,1],[1,3,2]])faces.push(f.map(n=>n+k));for(let i=0;i<4;i++)for(let j=i+1;j<4;j++)edges.push([k+i,k+j])}function visit(p,n){if(!n){leaf(p);return}for(let i=0;i<4;i++)visit(p.map(q=>q.map((v,j)=>(v+p[i][j])*.5)),n-1)}visit(corners,order);return{vertices,faces,edges,order}}
+root.ImpossibleSDK.fractal={tetrahedron};if(typeof module!=='undefined')module.exports=root.ImpossibleSDK.fractal;})(globalThis);

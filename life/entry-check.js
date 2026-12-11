@@ -1,0 +1,2 @@
+// Visible diagnostic if the life module could not load.
+(()=>{function check(){const b=document.getElementById('enterLife'),s=document.getElementById('lifeEntryStatus');if(typeof LifeModel==='undefined'||typeof LifeRenderer==='undefined'||b.dataset.lifeReady!=='true'){b.addEventListener('click',()=>{s.hidden=false;s.textContent='Modulo vita non caricato. Installa tutti i file della stessa versione oppure usa index.html autonomo.';});}}check();})();

@@ -1,0 +1,11 @@
+/* IMPOSSIBLE SDK / Geometry — parametric surfaces and 4D projections */
+(function(root){'use strict';const M=root.ImpossibleSDK.math,{TAU}=M;
+function surface(fn,nu=48,nv=24){const vertices=[],faces=[],edges=[];for(let i=0;i<=nu;i++)for(let j=0;j<=nv;j++)vertices.push(fn(i/nu*TAU,j/nv*TAU));for(let i=0;i<nu;i++)for(let j=0;j<nv;j++){const a=i*(nv+1)+j,b=a+nv+1;faces.push([a,b,b+1,a+1]);edges.push([a,b],[a,a+1])}return{vertices,faces,edges}}
+function make(kind,seed=1,detail=1){const rand=M.random(seed),phase=rand()*TAU,k=3+Math.floor(rand()*3),nu=Math.round(48*detail),nv=Math.round(24*detail);if(kind==='knot')return surface((u,v)=>{const a=2*u,b=3*u,r=1.03+.42*Math.cos(b+phase),tube=.24+.075*Math.cos(k*u+phase);return[(r+tube*Math.cos(v))*Math.cos(a),.70*Math.sin(b+phase)+tube*Math.sin(v),(r+tube*Math.cos(v))*Math.sin(a)]},nu,nv);
+if(kind==='bloom')return surface((u,v)=>{const th=v/2,r=1.07+.25*Math.cos(k*u+phase)*Math.sin(th)**2+.13*Math.cos(5*th);return[r*Math.sin(th)*Math.cos(u),r*Math.cos(th)*1.13,r*Math.sin(th)*Math.sin(u)]},nu,nv);
+if(kind==='mobius')return surface((u,v)=>{let t=v/TAU*2-1,r=1.12+.40*t*Math.cos(u*1.5+phase);return[r*Math.cos(u),.65*t*Math.sin(u*1.5+phase),r*Math.sin(u)]},nu,Math.max(8,Math.round(nv*.6)));
+if(kind==='hypercube'){const raw=Array.from({length:16},(_,i)=>Array.from({length:4},(_,j)=>i&(1<<j)?1:-1)),edges=[];for(let i=0;i<16;i++)for(let j=i+1;j<16;j++){let d=i^j;if((d&(d-1))===0)edges.push([i,j])}return{raw,vertices:raw.map(p=>project4(p,phase)),faces:[],edges}}
+return surface((u,v)=>{const r=1.08+.35*Math.cos(v*3+phase)*Math.cos(u*2);return[(r+.18*Math.cos(v))*Math.cos(u),.85*Math.sin(v)+.15*Math.sin(5*u),(r+.18*Math.cos(v))*Math.sin(u)]},nu,nv)}
+function project4(p,t){const c=Math.cos(t),s=Math.sin(t),x=p[0]*c-p[3]*s,w=p[0]*s+p[3]*c,y=p[1]*Math.cos(t*.63)-p[2]*Math.sin(t*.63),z=p[1]*Math.sin(t*.63)+p[2]*Math.cos(t*.63),d=2.8/(3.8-w);return[x*d,y*d,z*d]}
+function transform(mesh,t,scale,center){const c=Math.cos(t),s=Math.sin(t),a=mesh.raw?mesh.raw.map(p=>project4(p,t*.7)):mesh.vertices;return a.map(p=>[center[0]+scale*(p[0]*c+p[2]*s),center[1]+scale*p[1],center[2]+scale*(p[2]*c-p[0]*s)])}
+root.ImpossibleSDK.geometry={surface,make,project4,transform};if(typeof module!=='undefined')module.exports=root.ImpossibleSDK.geometry;})(globalThis);

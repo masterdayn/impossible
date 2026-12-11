@@ -1,0 +1,390 @@
+SUONO OFF|SOUND OFF|SON COUPÉ|SONIDO OFF
+SUONO ON|SOUND ON|SON ACTIVÉ|SONIDO ON
+PAUSA|PAUSE|PAUSE|PAUSA
+RIPRENDI|RESUME|REPRENDRE|REANUDAR
+Pausa|Pause|Pause|Pausa
+Riprendi|Resume|Reprendre|Reanudar
+IMMERSIONE|IMMERSIVE|IMMERSION|INMERSIÓN
+MOSTRA UI|SHOW UI|AFFICHER UI|MOSTRAR UI
+PROLOGO — ORIGINE|PROLOGUE — ORIGIN|PROLOGUE — ORIGINE|PRÓLOGO — ORIGEN
+Prima della materia, prima del tempo. Il nulla non è vuoto: aspetta un osservatore.|Before matter, before time. Nothingness is not empty: it awaits an observer.|Avant la matière, avant le temps. Le néant n’est pas vide : il attend un observateur.|Antes de la materia, antes del tiempo. La nada no está vacía: espera a un observador.
+Attraversa il portale|Cross the portal|Franchir le portail|Cruzar el portal
+Lascia una traccia|Leave a trace|Laisser une trace|Dejar una huella
+Entra negli spazi|Enter the spaces|Entrer dans les espaces|Entrar en los espacios
+Esplora la vita|Explore life|Explorer la vie|Explorar la vida
+Esplora Chronos|Explore Chronos|Explorer Chronos|Explorar Chronos
+Muovi il puntatore. Tocca lo spazio per generare un impulso.|Move the pointer. Touch the space to generate a pulse.|Déplacez le pointeur. Touchez l’espace pour créer une impulsion.|Mueve el cursor. Toca el espacio para generar un pulso.
+ATLAS / OTTO REALTÀ|ATLAS / EIGHT REALITIES|ATLAS / HUIT RÉALITÉS|ATLAS / OCHO REALIDADES
+● MOTORE IN INIZIALIZZAZIONE|● INITIALIZING ENGINE|● INITIALISATION DU MOTEUR|● INICIANDO MOTOR
+← → PER ESPLORARE|← → TO EXPLORE|← → POUR EXPLORER|← → PARA EXPLORAR
+Un universo scritto in codice.|A universe written in code.|Un univers écrit en code.|Un universo escrito en código.
+Otto scene procedurali. Nessun video, nessuna immagine di sfondo. Il puntatore altera i campi matematici; ogni impulso lascia una traccia nella sessione.|Eight procedural scenes. No video, no background images. The pointer alters mathematical fields; each pulse leaves a trace during the session.|Huit scènes procédurales. Ni vidéo ni image de fond. Le pointeur modifie les champs mathématiques ; chaque impulsion laisse une trace pendant la session.|Ocho escenas procedurales. Sin vídeo ni imágenes de fondo. El cursor altera los campos matemáticos; cada pulso deja una huella en la sesión.
+Il motore genera immagini in tempo reale con WebGL; se non disponibile, usa un renderer Canvas 2D. Le dimensioni visitate vengono salvate solo nel tuo browser.|The engine renders images in real time using WebGL or, if unavailable, Canvas 2D. Visited dimensions are saved only in your browser.|Le moteur génère des images en temps réel avec WebGL ou, à défaut, Canvas 2D. Les dimensions visitées sont enregistrées uniquement dans votre navigateur.|El motor genera imágenes en tiempo real con WebGL o, si no está disponible, Canvas 2D. Las dimensiones visitadas se guardan solo en tu navegador.
+Il suono è sintetizzato localmente e parte soltanto su richiesta. Nessun servizio AI remoto, nessun accesso a webcam o microfono.|Sound is synthesized locally and starts only on request. No remote AI service, no webcam or microphone access.|Le son est synthétisé localement et ne démarre que sur demande. Aucun service IA distant, aucun accès à la webcam ou au microphone.|El sonido se sintetiza localmente y solo se inicia a petición. Sin servicios de IA remotos ni acceso a cámara o micrófono.
+Azzera esplorazione|Reset exploration|Réinitialiser l’exploration|Reiniciar exploración
+Modifica la materia in tempo reale. DNA locale:|Modify matter in real time. Local DNA:|Modifiez la matière en temps réel. ADN local :|Modifica la materia en tiempo real. ADN local:
+Distanza osservatore|Observer distance|Distance de l’observateur|Distancia del observador
+Superficie|Surface|Surface|Superficie
+Metallo iridescente|Iridescent metal|Métal irisé|Metal iridiscente
+Ceramica|Ceramic|Céramique|Cerámica
+Emissione olografica|Holographic emission|Émission holographique|Emisión holográfica
+Precisione geometrica (WebGL)|Geometry precision (WebGL)|Précision géométrique (WebGL)|Precisión geométrica (WebGL)
+Economica|Low|Économique|Económica
+Bilanciata|Balanced|Équilibrée|Equilibrada
+Massima|Maximum|Maximale|Máxima
+Muta DNA|Mutate DNA|Muter l’ADN|Mutar ADN
+Esporta PNG|Export PNG|Exporter PNG|Exportar PNG
+Attiva JavaScript per esplorare le otto dimensioni di IMPOSSIBLE.|Enable JavaScript to explore the eight dimensions of IMPOSSIBLE.|Activez JavaScript pour explorer les huit dimensions d’IMPOSSIBLE.|Activa JavaScript para explorar las ocho dimensiones de IMPOSSIBLE.
+IL VIAGGIO|THE JOURNEY|LE VOYAGE|EL VIAJE
+ATLANTE|ATLAS|ATLAS|ATLAS
+Atlante|Atlas|Atlas|Atlas
+Attraversa il varco: la stanza successiva ha una scala diversa.|Cross the gateway: the next room has a different scale.|Franchissez le passage : la salle suivante a une échelle différente.|Cruza el umbral: la siguiente sala tiene una escala distinta.
+SPAZI|SPACES|ESPACES|ESPACIOS
+IPERCUBO 4D|4D HYPERCUBE|HYPERCUBE 4D|HIPERCUBO 4D
+AVVICINATI|APPROACH|APPROCHER|ACERCARSE
+ROTAZIONE XW|XW ROTATION|ROTATION XW|ROTACIÓN XW
+ROTAZIONE YW|YW ROTATION|ROTATION YW|ROTACIÓN YW
+ROTAZIONE AUTO|AUTO ROTATION|ROTATION AUTO|ROTACIÓN AUTO
+WASD / frecce · trascina per guardare · attraversa i portali a piedi.|WASD / arrows · drag to look · walk through portals.|WASD / flèches · glissez pour regarder · traversez les portails à pied.|WASD / flechas · arrastra para mirar · atraviesa los portales a pie.
+Un universo microscopico che nasce dalle regole.|A microscopic universe born from rules.|Un univers microscopique né de règles.|Un universo microscópico nacido de reglas.
+POPOLAZIONE|POPULATION|POPULATION|POBLACIÓN
+GENERAZIONE|GENERATION|GÉNÉRATION|GENERACIÓN
+NASCITE / MORTI|BIRTHS / DEATHS|NAISSANCES / MORTS|NACIMIENTOS / MUERTES
+TEMPO SIM.|SIM. TIME|TEMPS SIM.|TIEMPO SIM.
+BIOSFERA|BIOSPHERE|BIOSPHÈRE|BIOSFERA
+MORFOGENESI|MORPHOGENESIS|MORPHOGENÈSE|MORFOGÉNESIS
+Le cellule cercano nutrimento, crescono e trasmettono i propri caratteri.|Cells seek food, grow and pass on their traits.|Les cellules cherchent des nutriments, grandissent et transmettent leurs traits.|Las células buscan alimento, crecen y transmiten sus rasgos.
+NUTRI|FEED|NOURRIR|ALIMENTAR
+CREA|CREATE|CRÉER|CREAR
+OSSERVA|INSPECT|OBSERVER|OBSERVAR
+Tocca la biosfera per aggiungere nutrimento.|Touch the biosphere to add food.|Touchez la biosphère pour ajouter des nutriments.|Toca la biosfera para añadir alimento.
+Seleziona Osserva e tocca una cellula per leggere il suo DNA.|Select Inspect and touch a cell to read its DNA.|Sélectionnez Observer et touchez une cellule pour lire son ADN.|Selecciona Observar y toca una célula para leer su ADN.
++ Archivia esemplare|+ Archive specimen|+ Archiver le spécimen|+ Archivar espécimen
+Archivio|Archive|Archives|Archivo
+Velocità|Speed|Vitesse|Velocidad
+Mutazione|Mutation|Mutation|Mutación
+Risorse|Resources|Ressources|Recursos
+Microscopio|Microscope|Microscope|Microscopio
+Morfogenesi|Morphogenesis|Morphogenèse|Morfogénesis
+Corallo|Coral|Corail|Coral
+Labirinto|Maze|Labyrinthe|Laberinto
+Cellule|Cells|Cellules|Células
+Effetti ottici|Optical effects|Effets optiques|Efectos ópticos
+Salva|Save|Enregistrer|Guardar
+Nuovo universo|New universe|Nouvel univers|Nuevo universo
+SIMULAZIONE LIVE|LIVE SIMULATION|SIMULATION EN DIRECT|SIMULACIÓN EN VIVO
+SIMULAZIONE IN PAUSA|SIMULATION PAUSED|SIMULATION EN PAUSE|SIMULACIÓN EN PAUSA
+Nessun evento recente|No recent events|Aucun événement récent|Sin eventos recientes
+LAB / CONTROLLI|LAB / CONTROLS|LAB / COMMANDES|LAB / CONTROLES
+La luce|Light|La lumière|La luz
+si piega.|bends.|se courbe.|se curva.
+Il tempo è una materia. Modifica le forze che governano questa realtà.|Time is matter. Change the forces governing this reality.|Le temps est une matière. Modifiez les forces qui gouvernent cette réalité.|El tiempo es materia. Modifica las fuerzas que gobiernan esta realidad.
+Genera un'anomalia|Generate an anomaly|Générer une anomalie|Generar una anomalía
+Riscrivi la realtà.|Rewrite reality.|Réécrivez la réalité.|Reescribe la realidad.
+Ripristina|Reset|Réinitialiser|Restablecer
+Esporta JSON|Export JSON|Exporter JSON|Exportar JSON
+Salva immagine PNG|Save PNG image|Enregistrer l’image PNG|Guardar imagen PNG
+DNA del giorno|Daily DNA|ADN du jour|ADN del día
+LAB / CODICE|LAB / CODE|LAB / CODE|LAB / CÓDIGO
+ORIGINE|ORIGIN|ORIGINE|ORIGEN
+COSMO|COSMOS|COSMOS|COSMOS
+SPAZIO|SPACE|ESPACE|ESPACIO
+VITA|LIFE|VIE|VIDA
+IMPRONTA|SIGNATURE|EMPREINTE|HUELLA
+Prima|Before|Avant|Antes
+ di tutto.|everything.|tout.|de todo.
+di tutto.|everything.|tout.|de todo.
+Attraversa|Cross|Traverser|Cruzar
+Esplora la dimensione|Explore the dimension|Explorer la dimension|Explorar la dimensión
+MUOVI IL PUNTATORE · TOCCA PER ALTERARE LA MATERIA|MOVE THE POINTER · TOUCH TO ALTER MATTER|DÉPLACEZ LE POINTEUR · TOUCHEZ POUR MODIFIER LA MATIÈRE|MUEVE EL CURSOR · TOCA PARA ALTERAR LA MATERIA
+Viaggio|Journey|Voyage|Viaje
+ARCHIVIO DELLE REALTÀ / 04|REALITY ARCHIVE / 04|ARCHIVES DES RÉALITÉS / 04|ARCHIVO DE REALIDADES / 04
+REALTÀ SINTETICA|SYNTHETIC REALITY|RÉALITÉ SYNTHÉTIQUE|REALIDAD SINTÉTICA
+Riscrivi|Rewrite|Réécrivez|Reescribe
+la realtà.|reality.|la réalité.|la realidad.
+Una frase diventa un mondo. Nessuna fotografia, nessuna sequenza pre-renderizzata.|A sentence becomes a world. No photographs, no pre-rendered sequences.|Une phrase devient un monde. Ni photos ni séquences précalculées.|Una frase se convierte en un mundo. Sin fotografías ni secuencias prerenderizadas.
+DESCRIVI IL TUO UNIVERSO|DESCRIBE YOUR UNIVERSE|DÉCRIVEZ VOTRE UNIVERS|DESCRIBE TU UNIVERSO
+Genera|Generate|Générer|Generar
+INTERPRETAZIONE PROCEDURALE · NON UN MODELLO AI|PROCEDURAL INTERPRETATION · NOT AN AI MODEL|INTERPRÉTATION PROCÉDURALE · PAS UN MODÈLE IA|INTERPRETACIÓN PROCEDURAL · NO ES UN MODELO DE IA
+Profondità|Depth|Profondeur|Profundidad
+Energia|Energy|Énergie|Energía
+Collasso della realtà|Reality collapse|Effondrement de la réalité|Colapso de la realidad
+Esporta configurazione|Export configuration|Exporter la configuration|Exportar configuración
+Salva immagine|Save image|Enregistrer l’image|Guardar imagen
+INIZIALIZZAZIONE|INITIALIZING|INITIALISATION|INICIALIZACIÓN
+Parametri|Parameters|Paramètres|Parámetros
+Esci|Exit|Quitter|Salir
+UN SOGNO SENZA FINE / 72 S|AN ENDLESS DREAM / 72 S|UN RÊVE SANS FIN / 72 S|UN SUEÑO SIN FIN / 72 S
+La marea del vuoto|The tide of the void|La marée du vide|La marea del vacío
+Nuovo sogno|New dream|Nouveau rêve|Nuevo sueño
+Museo|Museum|Musée|Museo
+Intensità|Intensity|Intensité|Intensidad
++ Conserva nel museo|+ Keep in museum|+ Conserver au musée|+ Conservar en el museo
+Registra video|Record video|Enregistrer la vidéo|Grabar vídeo
+REGISTRAZIONE LOCALE · MAX 60 S|LOCAL RECORDING · MAX 60 S|ENREGISTREMENT LOCAL · MAX 60 S|GRABACIÓN LOCAL · MÁX. 60 S
+Memoria dei sogni|Dream memory|Mémoire des rêves|Memoria de los sueños
+Le configurazioni salvate restano in questo browser. Riprendi la scena o rimuovila.|Saved configurations stay in this browser. Resume or remove a scene.|Les configurations restent dans ce navigateur. Reprenez ou supprimez la scène.|Las configuraciones se guardan en este navegador. Reanuda o elimina la escena.
+Atto|Act|Acte|Acto
+Regia|Direction|Réalisation|Dirección
+Suono|Sound|Son|Sonido
+La materia impossibile|Impossible matter|La matière impossible|La materia imposible
+Conserva|Keep|Conserver|Conservar
+Atelier del museo|Museum studio|Atelier du musée|Taller del museo
+Luce / energia|Light / energy|Lumière / énergie|Luz / energía
+Nuova firma|New signature|Nouvelle signature|Nueva firma
+Esporta immagine PNG|Export PNG image|Exporter l’image PNG|Exportar imagen PNG
+Capsule temporali|Time capsules|Capsules temporelles|Cápsulas temporales
+Centro|Center|Centrer|Centro
+Atelier|Studio|Atelier|Taller
+Lo spazio|Space|L’espace|El espacio
+Prossimo fenomeno|Next phenomenon|Phénomène suivant|Siguiente fenómeno
+Rigenera|Regenerate|Régénérer|Regenerar
+Trascina per alterare la realtà.|Drag to alter reality.|Glissez pour modifier la réalité.|Arrastra para alterar la realidad.
+ARCHITETTURA IMPOSSIBILE|IMPOSSIBLE ARCHITECTURE|ARCHITECTURE IMPOSSIBLE|ARQUITECTURA IMPOSIBLE
+BIOLOGIA SINTETICA|SYNTHETIC BIOLOGY|BIOLOGIE SYNTHÉTIQUE|BIOLOGÍA SINTÉTICA
+MATERIA INSTABILE|UNSTABLE MATTER|MATIÈRE INSTABLE|MATERIA INESTABLE
+MATEMATICA DELL’ETERNO|MATHEMATICS OF ETERNITY|MATHÉMATIQUES DE L’ÉTERNITÉ|MATEMÁTICAS DE LA ETERNIDAD
+MEMORIA ARTIFICIALE|ARTIFICIAL MEMORY|MÉMOIRE ARTIFICIELLE|MEMORIA ARTIFICIAL
+MATERIA POROSA|POROUS MATTER|MATIÈRE POREUSE|MATERIA POROSA
+TOPOLOGIA IMPOSSIBILE|IMPOSSIBLE TOPOLOGY|TOPOLOGIE IMPOSSIBLE|TOPOLOGÍA IMPOSIBLE
+Un corridoio senza principio né fine. La prospettiva si piega, lo spazio dimentica le proprie regole.|A corridor without beginning or end. Perspective bends; space forgets its own rules.|Un couloir sans début ni fin. La perspective se courbe, l’espace oublie ses règles.|Un pasillo sin principio ni fin. La perspectiva se curva, el espacio olvida sus reglas.
+Qualcosa prende forma. Un organismo matematico emerge dalla tensione fra ordine e caos.|Something takes shape. A mathematical organism emerges from the tension between order and chaos.|Quelque chose prend forme. Un organisme mathématique émerge de la tension entre ordre et chaos.|Algo toma forma. Un organismo matemático surge de la tensión entre orden y caos.
+Una materia senza nome cambia pelle. La luce diventa liquida, il confine non è più definito.|Nameless matter sheds its skin. Light becomes liquid; boundaries dissolve.|Une matière sans nom change de peau. La lumière devient liquide, les frontières s’effacent.|Una materia sin nombre muda de piel. La luz se vuelve líquida, los límites se desvanecen.
+Ogni forma contiene un’altra forma. Attraversa una spirale di geometrie che si ripetono oltre lo sguardo.|Every form contains another. Cross a spiral of geometries repeating beyond sight.|Chaque forme en contient une autre. Traversez une spirale de géométries qui se répètent au-delà du regard.|Cada forma contiene otra. Atraviesa una espiral de geometrías que se repiten más allá de la vista.
+Una costellazione di connessioni reagisce alle tue tracce. Una metafora visiva di una mente, non una coscienza reale.|A constellation of connections responds to your traces. A visual metaphor for a mind, not actual consciousness.|Une constellation de connexions réagit à vos traces. Une métaphore visuelle de l’esprit, non une conscience réelle.|Una constelación de conexiones reacciona a tus huellas. Una metáfora visual de la mente, no una conciencia real.
+Una rete di materia attraversa se stessa. Nessuna superficie è davvero chiusa.|A network of matter passes through itself. No surface is truly closed.|Un réseau de matière se traverse lui-même. Aucune surface n’est vraiment fermée.|Una red de materia se atraviesa a sí misma. Ninguna superficie está realmente cerrada.
+Un nastro chiuso ruota attraverso la propria geometria. La forma diventa un paradosso.|A closed ribbon twists through its own geometry. Form becomes a paradox.|Un ruban fermé tourne à travers sa propre géométrie. La forme devient un paradoxe.|Una cinta cerrada gira a través de su propia geometría. La forma se convierte en paradoja.
+La prima soglia. Il varco davanti a te conduce a una cattedrale più grande.|The first threshold. The gateway ahead leads to a larger cathedral.|Le premier seuil. Le passage devant vous mène à une cathédrale plus grande.|El primer umbral. El paso frente a ti conduce a una catedral más grande.
+Una stanza monumentale. La scala del tuo corpo è cambiata durante il passaggio.|A monumental room. Your body’s scale changed as you crossed.|Une salle monumentale. L’échelle de votre corps a changé pendant le passage.|Una sala monumental. La escala de tu cuerpo cambió al cruzar.
+Lo spazio si contrae. Una luce insolita sulla parete laterale nasconde un altro percorso.|Space contracts. An unusual light on the side wall hides another path.|L’espace se contracte. Une lumière inhabituelle sur le mur latéral cache un autre chemin.|El espacio se contrae. Una luz inusual en la pared lateral oculta otro camino.
+Il prossimo varco conduce alla prima stanza, chiudendo il ciclo senza un corridoio fisico.|The next gateway leads to the first room, closing the loop without a physical corridor.|Le prochain passage mène à la première salle, fermant la boucle sans couloir physique.|El siguiente paso lleva a la primera sala, cerrando el ciclo sin un pasillo físico.
+Una camera fuori dall’atlante. Torna indietro per rientrare nella piega.|A chamber beyond the atlas. Go back to return to the fold.|Une chambre hors de l’atlas. Revenez en arrière pour retrouver le pli.|Una cámara fuera del atlas. Retrocede para volver al pliegue.
+Ruota il vero ipercubo nei piani XW e YW. Proiezione prospettica 4D → 3D → 2D.|Rotate a true hypercube in the XW and YW planes. Perspective projection 4D → 3D → 2D.|Faites tourner un véritable hypercube dans les plans XW et YW. Projection perspective 4D → 3D → 2D.|Gira un hipercubo real en los planos XW e YW. Proyección en perspectiva 4D → 3D → 2D.
+Trascina per ruotare nei piani 4D oppure usa i due controlli.|Drag to rotate in the 4D planes or use the two controls.|Glissez pour tourner dans les plans 4D ou utilisez les deux commandes.|Arrastra para girar en los planos 4D o usa los dos controles.
+ANOMALIA SCOPERTA|ANOMALY DISCOVERED|ANOMALIE DÉCOUVERTE|ANOMALÍA DESCUBIERTA
+TORNA ATTRAVERSO IL VARCO POSTERIORE|RETURN THROUGH THE REAR GATE|REVENIR PAR LE PASSAGE ARRIÈRE|REGRESA POR EL PASO TRASERO
+AVVICINAMENTO AUTOMATICO|AUTO APPROACH|APPROCHE AUTOMATIQUE|ACERCAMIENTO AUTOMÁTICO
+GUIDA INTERROTTA|GUIDANCE STOPPED|GUIDAGE INTERROMPU|GUÍA INTERRUMPIDA
+Prima del tempo esiste soltanto una possibilità. Il tuo sguardo le dà forma.|Before time, only one possibility exists. Your gaze gives it form.|Avant le temps, une seule possibilité existe. Votre regard lui donne forme.|Antes del tiempo solo existe una posibilidad. Tu mirada le da forma.
+Il nulla|Nothingness|Le néant|La nada
+esplode.|explodes.|explose.|explota.
+Una sola materia diventa un universo. Le particelle conservano la memoria della loro origine.|A single substance becomes a universe. Particles retain the memory of their origin.|Une seule matière devient un univers. Les particules gardent la mémoire de leur origine.|Una sola materia se convierte en un universo. Las partículas conservan la memoria de su origen.
+Oltre|Beyond|Au-delà|Más allá de
+lo spazio.|space.|de l’espace.|el espacio.
+La geometria diventa una soglia. Attraversala e abbandona le regole del mondo conosciuto.|Geometry becomes a threshold. Cross it and leave the rules of the known world behind.|La géométrie devient un seuil. Franchissez-le et quittez les règles du monde connu.|La geometría se convierte en un umbral. Crúzalo y abandona las reglas del mundo conocido.
+La materia|Matter|La matière|La materia
+respira.|breathes.|respire.|respira.
+Dalla ripetizione nasce una forma. Dalla variazione nasce la possibilità di evolvere.|Repetition gives rise to form. Variation gives rise to the possibility of evolution.|De la répétition naît une forme. De la variation naît la possibilité d’évoluer.|De la repetición nace una forma. De la variación nace la posibilidad de evolucionar.
+Niente è|Nothing is|Rien n’est|Nada es
+identico.|identical.|identique.|idéntico.
+Questa configurazione nasce da un seme numerico locale. È la firma visiva del tuo universo.|This configuration comes from a local numeric seed. It is your universe’s visual signature.|Cette configuration naît d’une graine numérique locale. C’est la signature visuelle de votre univers.|Esta configuración nace de una semilla numérica local. Es la firma visual de tu universo.
+Esplora il nulla|Explore the void|Explorer le vide|Explorar el vacío
+Esplora Sentience|Explore Sentience|Explorer Sentience|Explorar Sentience
+Ricomincia|Start again|Recommencer|Volver a empezar
+Il caos|Chaos|Le chaos|El caos
+ha forma.|has form.|a une forme.|tiene forma.
+si ripiega.|folds.|se replie.|se pliega.
+Un orizzonte luminoso, deformato da una lente matematica.|A luminous horizon distorted by a mathematical lens.|Un horizon lumineux déformé par une lentille mathématique.|Un horizonte luminoso deformado por una lente matemática.
+Una traiettoria di Lorenz rivela l’ordine nascosto nel caos.|A Lorenz trajectory reveals the order hidden in chaos.|Une trajectoire de Lorenz révèle l’ordre caché dans le chaos.|Una trayectoria de Lorenz revela el orden oculto en el caos.
+Un tunnel ricorsivo trasforma geometria e profondità.|A recursive tunnel transforms geometry and depth.|Un tunnel récursif transforme géométrie et profondeur.|Un túnel recursivo transforma geometría y profundidad.
+Distorsione|Distortion|Distorsion|Distorsión
+Tempo / direzione|Time / direction|Temps / direction|Tiempo / dirección
+Inclinazione|Tilt|Inclinaison|Inclinación
+Luminescenza|Luminescence|Luminescence|Luminiscencia
+Torsione|Twist|Torsion|Torsión
+DNA del giorno UTC|Daily UTC DNA|ADN du jour UTC|ADN del día UTC
+Nuova firma matematica|New mathematical signature|Nouvelle signature mathématique|Nueva firma matemática
+Generazione|Generation|Génération|Generación
+Genitore|Parent|Parent|Progenitor
+Sensore|Sensor|Capteur|Sensor
+Dimensione|Size|Taille|Tamaño
+Metabolismo|Metabolism|Métabolisme|Metabolismo
+Membrana|Membrane|Membrane|Membrana
+Due sostanze virtuali reagiscono e si diffondono, generando strutture spontanee.|Two virtual substances react and diffuse, generating spontaneous structures.|Deux substances virtuelles réagissent et diffusent, générant des structures spontanées.|Dos sustancias virtuales reaccionan y se difunden, generando estructuras espontáneas.
+Tocca o disegna per perturbare le concentrazioni.|Touch or draw to disturb concentrations.|Touchez ou dessinez pour perturber les concentrations.|Toca o dibuja para alterar las concentraciones.
+Tocca per generare una nuova cellula.|Touch to generate a new cell.|Touchez pour créer une nouvelle cellule.|Toca para generar una nueva célula.
+Tocca un organismo per osservare il DNA.|Touch an organism to inspect its DNA.|Touchez un organisme pour observer son ADN.|Toca un organismo para observar su ADN.
+SOGNO|DREAM|RÊVE|SUEÑO
+SPECCHIO|MIRROR|MIROIR|ESPEJO
+DISCESA|DESCENT|DESCENTE|DESCENSO
+GIARDINO|GARDEN|JARDIN|JARDÍN
+Montagne viola oltre il tempo|Purple mountains beyond time|Montagnes violettes au-delà du temps|Montañas violetas más allá del tiempo
+Specchi di cristallo blu|Blue crystal mirrors|Miroirs de cristal bleu|Espejos de cristal azul
+Abisso infinito di oro|Infinite golden abyss|Abîme infini doré|Abismo infinito de oro
+Foresta aliena verde|Green alien forest|Forêt extraterrestre verte|Bosque alienígena verde
+Un sogno oltre il tempo|A dream beyond time|Un rêve au-delà du temps|Un sueño más allá del tiempo
+Una superficie si piega, come un oceano senza gravità.|A surface folds like an ocean without gravity.|Une surface se plie, tel un océan sans gravité.|Una superficie se pliega, como un océano sin gravedad.
+La cattedrale di luce|The cathedral of light|La cathédrale de lumière|La catedral de luz
+Architetture concentriche emergono dalla stessa materia.|Concentric architecture emerges from the same matter.|Des architectures concentriques émergent de la même matière.|Arquitecturas concéntricas emergen de la misma materia.
+Il fiore impossibile|The impossible flower|La fleur impossible|La flor imposible
+La geometria diventa organica e cresce nello spazio.|Geometry becomes organic and grows in space.|La géométrie devient organique et grandit dans l’espace.|La geometría se vuelve orgánica y crece en el espacio.
+L’eco dell’infinito|The echo of infinity|L’écho de l’infini|El eco del infinito
+Una spirale si avvolge su se stessa, poi ritorna al principio.|A spiral coils around itself, then returns to the beginning.|Une spirale s’enroule sur elle-même, puis revient au début.|Una espiral se enrolla sobre sí misma y regresa al principio.
+Sogno digitale|Digital dream|Rêve numérique|Sueño digital
+Una superficie tubolare si avvolge attorno a se stessa, senza un modello precaricato.|A tubular surface winds around itself, without a preloaded model.|Une surface tubulaire s’enroule sur elle-même, sans modèle préchargé.|Una superficie tubular se enrolla sobre sí misma, sin modelo precargado.
+Botanica di un altro mondo|Botany from another world|Botanique d’un autre monde|Botánica de otro mundo
+Una superficie parametrica che ricorda una forma vivente, plasmata dalla firma della sala.|A parametric surface reminiscent of a living form, shaped by the room’s signature.|Une surface paramétrique évoquant une forme vivante, façonnée par la signature de la salle.|Una superficie paramétrica que recuerda una forma viva, modelada por la firma de la sala.
+Il lato che non esiste|The side that does not exist|Le côté qui n’existe pas|El lado que no existe
+Un nastro a tre mezze torsioni: una sola superficie, una geometria fuori dalle convenzioni.|A ribbon with three half-twists: one surface, an unconventional geometry.|Un ruban à trois demi-torsions : une seule surface, une géométrie hors convention.|Una cinta con tres medias torsiones: una sola superficie, una geometría fuera de lo convencional.
+Oltre tre dimensioni|Beyond three dimensions|Au-delà de trois dimensions|Más allá de tres dimensiones
+Sedici vertici e trentadue spigoli di un ipercubo, proiettati dinamicamente in tre dimensioni.|Sixteen vertices and thirty-two edges of a hypercube, dynamically projected into three dimensions.|Seize sommets et trente-deux arêtes d’un hypercube, projetés dynamiquement en trois dimensions.|Dieciséis vértices y treinta y dos aristas de un hipercubo, proyectados dinámicamente en tres dimensiones.
+L’ultima eco|The last echo|Le dernier écho|El último eco
+Un tetraedro impossibile: la stessa forma si ripete a scale sempre più piccole. Una scultura ricorsiva nascosta.|An impossible tetrahedron: the same shape repeats at ever smaller scales. A hidden recursive sculpture.|Un tétraèdre impossible : la même forme se répète à des échelles toujours plus petites. Une sculpture récursive cachée.|Un tetraedro imposible: la misma forma se repite a escalas cada vez menores. Una escultura recursiva oculta.
+Attraversa un disco di Poincaré. Le linee sono geodetiche, le distanze non seguono la geometria ordinaria. Trascina per spostare il centro.|Explore a Poincaré disk. Lines are geodesics; distances do not follow ordinary geometry. Drag to move the center.|Explorez un disque de Poincaré. Les lignes sont des géodésiques ; les distances ne suivent pas la géométrie ordinaire. Glissez pour déplacer le centre.|Explora un disco de Poincaré. Las líneas son geodésicas; las distancias no siguen la geometría ordinaria. Arrastra para mover el centro.
+Inietta pigmenti luminosi in una griglia di velocità. Trascina per generare vortici e mescolare la materia.|Inject luminous pigments into a velocity grid. Drag to create vortices and mix matter.|Injectez des pigments lumineux dans une grille de vitesse. Glissez pour créer des tourbillons et mélanger la matière.|Inyecta pigmentos luminosos en una cuadrícula de velocidad. Arrastra para generar vórtices y mezclar materia.
+scorre.|flows.|s’écoule.|fluye.
+Advezione + proiezione della pressione|Advection + pressure projection|Advection + projection de pression|Advección + proyección de presión
+prende forma.|takes shape.|prend forme.|toma forma.
+Migliaia di punti seguono un campo dinamico classico. Tocca e trascina per deformare le traiettorie.|Thousands of points follow a classical dynamic field. Touch and drag to deform their paths.|Des milliers de points suivent un champ dynamique classique. Touchez et glissez pour déformer les trajectoires.|Miles de puntos siguen un campo dinámico clásico. Toca y arrastra para deformar las trayectorias.
+Poincaré / curvatura −1|Poincaré / curvature −1|Poincaré / courbure −1|Poincaré / curvatura −1
+112 × 80 / 8.960 celle|112 × 80 / 8,960 cells|112 × 80 / 8 960 cellules|112 × 80 / 8.960 celdas
+6.000 particelle / campo classico|6,000 particles / classical field|6 000 particules / champ classique|6.000 partículas / campo clásico
+Biosfera salvata nel browser.|Biosphere saved in browser.|Biosphère enregistrée dans le navigateur.|Biosfera guardada en el navegador.
+Salvataggio locale non disponibile.|Local saving unavailable.|Enregistrement local indisponible.|Guardado local no disponible.
+L’esemplare non è più in vita.|The specimen is no longer alive.|Le spécimen n’est plus vivant.|El espécimen ya no está vivo.
+La biosfera non è riuscita ad avviarsi. Riprova. Se il problema persiste, apri la console del browser (F12).|The biosphere could not start. Try again. If the problem persists, open the browser console (F12).|La biosphère n’a pas pu démarrer. Réessayez. Si le problème persiste, ouvrez la console du navigateur (F12).|No se pudo iniciar la biosfera. Inténtalo de nuevo. Si el problema persiste, abre la consola del navegador (F12).
+Inizializzazione della biosfera…|Initializing biosphere…|Initialisation de la biosphère…|Iniciando biosfera…
+Biosfera recuperata.|Biosphere restored.|Biosphère restaurée.|Biosfera recuperada.
+Nuovo ecosistema inizializzato.|New ecosystem initialized.|Nouvel écosystème initialisé.|Nuevo ecosistema iniciado.
+Nuovo organismo|New organism|Nouvel organisme|Nuevo organismo
+Limite popolazione raggiunto.|Population limit reached.|Limite de population atteinte.|Límite de población alcanzado.
+Nessuna cellula nel punto selezionato.|No cell at the selected point.|Aucune cellule au point sélectionné.|No hay células en el punto seleccionado.
+Creare un nuovo universo? La biosfera e il suo archivio verranno sostituiti.|Create a new universe? The biosphere and its archive will be replaced.|Créer un nouvel univers ? La biosphère et ses archives seront remplacées.|¿Crear un nuevo universo? Se reemplazarán la biosfera y su archivo.
+Nuovo universo creato.|New universe created.|Nouvel univers créé.|Nuevo universo creado.
+Esemplare archiviato.|Specimen archived.|Spécimen archivé.|Espécimen archivado.
+Esportazione non disponibile.|Export unavailable.|Exportation indisponible.|Exportación no disponible.
+PNG esportato.|PNG exported.|PNG exporté.|PNG exportado.
+Audio non disponibile|Audio unavailable|Audio indisponible|Audio no disponible
+Audio non disponibile.|Audio unavailable.|Audio indisponible.|Audio no disponible.
+Cattura non disponibile|Capture unavailable|Capture indisponible|Captura no disponible
+Cattura esportata|Capture exported|Capture exportée|Captura exportada
+Memoria locale non disponibile.|Local memory unavailable.|Mémoire locale indisponible.|Memoria local no disponible.
+Errore del renderer. Riprova.|Rendering error. Try again.|Erreur de rendu. Réessayez.|Error de renderizado. Inténtalo de nuevo.
+Chronos non disponibile:|Chronos unavailable:|Chronos indisponible :|Chronos no disponible:
+Il motore dei sogni non è disponibile.|The dream engine is unavailable.|Le moteur des rêves est indisponible.|El motor de sueños no está disponible.
+The Dream Machine non è disponibile in questo browser.|The Dream Machine is unavailable in this browser.|The Dream Machine est indisponible dans ce navigateur.|The Dream Machine no está disponible en este navegador.
+Nessun sogno salvato.|No saved dreams.|Aucun rêve enregistré.|No hay sueños guardados.
+Sogno ripristinato.|Dream restored.|Rêve restauré.|Sueño restaurado.
+Sogno rimosso.|Dream removed.|Rêve supprimé.|Sueño eliminado.
+Rimozione valida solo nella sessione.|Removal applies only to this session.|Suppression valable uniquement pour cette session.|Eliminación válida solo para esta sesión.
+Registrazione non supportata.|Recording unsupported.|Enregistrement non pris en charge.|Grabación no compatible.
+Video pronto per il download.|Video ready to download.|Vidéo prête à télécharger.|Vídeo listo para descargar.
+Video vuoto: riprova con una registrazione più lunga.|Empty video: try a longer recording.|Vidéo vide : essayez un enregistrement plus long.|Vídeo vacío: prueba con una grabación más larga.
+Registrazione interrotta per errore.|Recording stopped due to an error.|Enregistrement interrompu par une erreur.|Grabación interrumpida por un error.
+Registrazione con audio · max 60 s|Recording with audio · max 60 s|Enregistrement avec audio · max 60 s|Grabación con audio · máx. 60 s
+Registrazione senza audio · max 60 s|Recording without audio · max 60 s|Enregistrement sans audio · max 60 s|Grabación sin audio · máx. 60 s
+Registrazione non disponibile in questo browser.|Recording unavailable in this browser.|Enregistrement indisponible dans ce navigateur.|Grabación no disponible en este navegador.
+Nuova firma generata.|New signature generated.|Nouvelle signature générée.|Nueva firma generada.
+Sogno conservato nel museo.|Dream kept in the museum.|Rêve conservé au musée.|Sueño conservado en el museo.
+Sogno conservato solo in questa sessione.|Dream kept only for this session.|Rêve conservé uniquement pour cette session.|Sueño conservado solo en esta sesión.
+Rimuovi|Remove|Supprimer|Eliminar
+Termina e salva|Stop and save|Arrêter et enregistrer|Detener y guardar
+Nessuna capsula conservata.|No capsules saved.|Aucune capsule conservée.|No hay cápsulas guardadas.
+Capsula non valida.|Invalid capsule.|Capsule non valide.|Cápsula no válida.
+Capsula ripristinata.|Capsule restored.|Capsule restaurée.|Cápsula restaurada.
+Rimuovi capsula|Remove capsule|Supprimer la capsule|Eliminar cápsula
+Capsula rimossa.|Capsule removed.|Capsule supprimée.|Cápsula eliminada.
+Rimossa solo per la sessione.|Removed only for this session.|Supprimée uniquement pour cette session.|Eliminada solo para esta sesión.
+Visita prima le quattro sale principali.|Visit the four main rooms first.|Visitez d’abord les quatre salles principales.|Visita primero las cuatro salas principales.
+ANOMALIA / Sala segreta scoperta.|ANOMALY / Secret room discovered.|ANOMALIE / Salle secrète découverte.|ANOMALÍA / Sala secreta descubierta.
+Il museo non è disponibile: errore del renderer.|Museum unavailable: rendering error.|Musée indisponible : erreur de rendu.|Museo no disponible: error de renderizado.
+WASD / frecce · trascina per guardare · attraversa il portale|WASD / arrows · drag to look · cross the portal|WASD / flèches · glissez pour regarder · traversez le portail|WASD / flechas · arrastra para mirar · cruza el portal
+Impossibile inizializzare il museo.|Could not initialize the museum.|Impossible d’initialiser le musée.|No se pudo iniciar el museo.
+Capsula conservata.|Capsule saved.|Capsule conservée.|Cápsula guardada.
+Capsula conservata solo nella sessione.|Capsule saved only for this session.|Capsule conservée uniquement pour cette session.|Cápsula guardada solo para esta sesión.
+Apri|Open|Ouvrir|Abrir
+WEBGL 2 / SHADER ATTIVO|WEBGL 2 / SHADER ACTIVE|WEBGL 2 / SHADER ACTIF|WEBGL 2 / SHADER ACTIVO
+CANVAS / MODALITÀ COMPATIBILE|CANVAS / COMPATIBILITY MODE|CANVAS / MODE COMPATIBILITÉ|CANVAS / MODO COMPATIBLE
+Canvas non disponibile|Canvas unavailable|Canvas indisponible|Canvas no disponible
+Il motore Reality non è disponibile in questo browser.|Reality engine unavailable in this browser.|Moteur Reality indisponible dans ce navigateur.|Motor Reality no disponible en este navegador.
+ESPORTAZIONE NON DISPONIBILE|EXPORT UNAVAILABLE|EXPORTATION INDISPONIBLE|EXPORTACIÓN NO DISPONIBLE
+CANVAS / GPU NON DISPONIBILE|CANVAS / GPU UNAVAILABLE|CANVAS / GPU INDISPONIBLE|CANVAS / GPU NO DISPONIBLE
+Immagine esportata.|Image exported.|Image exportée.|Imagen exportada.
+Modulo vita non caricato. Installa tutti i file della stessa versione oppure usa index.html autonomo.|Life module not loaded. Install all files from the same version or use the standalone index.html.|Module Life non chargé. Installez tous les fichiers de la même version ou utilisez le fichier index.html autonome.|Módulo Life no cargado. Instala todos los archivos de la misma versión o utiliza el index.html autónomo.
+Atti del viaggio|Journey acts|Actes du voyage|Actos del viaje
+Avanti|Forward|Avancer|Avanzar
+Indietro|Back|Reculer|Atrás
+Destra|Right|Droite|Derecha
+Sinistra|Left|Gauche|Izquierda
+Ruota a destra|Turn right|Tourner à droite|Girar a la derecha
+Ruota a sinistra|Turn left|Tourner à gauche|Girar a la izquierda
+Biosfera artificiale interattiva|Interactive artificial biosphere|Biosphère artificielle interactive|Biosfera artificial interactiva
+Chiudi atelier|Close studio|Fermer l’atelier|Cerrar taller
+Chiudi informazioni|Close information|Fermer les informations|Cerrar información
+Chiudi laboratorio|Close laboratory|Fermer le laboratoire|Cerrar laboratorio
+Chiudi museo|Close museum|Fermer le musée|Cerrar museo
+Chronos — laboratorio temporale|Chronos — time laboratory|Chronos — laboratoire temporel|Chronos — laboratorio temporal
+Controlli del sogno|Dream controls|Commandes du rêve|Controles del sueño
+Controlli di movimento|Movement controls|Commandes de déplacement|Controles de movimiento
+Dimensioni|Dimensions|Dimensions|Dimensiones
+Esperimenti|Experiments|Expériences|Experimentos
+Fenomeni|Phenomena|Phénomènes|Fenómenos
+Il viaggio impossibile|The impossible journey|Le voyage impossible|El viaje imposible
+Impossible, origine|Impossible, origin|Impossible, origine|Impossible, origen
+Informazioni sul progetto|Project information|Informations sur le projet|Información del proyecto
+Laboratorio della materia|Matter laboratory|Laboratoire de la matière|Laboratorio de materia
+Museo tridimensionale procedurale|Procedural 3D museum|Musée 3D procédural|Museo 3D procedural
+Realtà|Realities|Réalités|Realidades
+Sale del museo|Museum rooms|Salles du musée|Salas del museo
+Scultura generativa in metamorfosi|Morphing generative sculpture|Sculpture générative en métamorphose|Escultura generativa en metamorfosis
+Simulazione interattiva|Interactive simulation|Simulation interactive|Simulación interactiva
+Synthetic Life — biosfera|Synthetic Life — biosphere|Synthetic Life — biosphère|Synthetic Life — biosfera
+Universo procedurale interattivo|Interactive procedural universe|Univers procédural interactif|Universo procedural interactivo
+Vista prospettica dello spazio|Perspective view of space|Vue en perspective de l’espace|Vista en perspectiva del espacio
+Attiva audio|Enable audio|Activer le son|Activar audio
+Informazioni|Information|Informations|Información
+Laboratorio materia|Matter laboratory|Laboratoire de la matière|Laboratorio de materia
+Modalità immersiva|Immersive mode|Mode immersif|Modo inmersivo
+Riduci movimento|Reduce motion|Réduire le mouvement|Reducir movimiento
+ATTO|ACT|ACTE|ACTO
+DIMENSIONE|DIMENSION|DIMENSION|DIMENSIÓN
+ESPLORATE|EXPLORED|EXPLORÉES|EXPLORADAS
+TRACCIA|TRACE|TRACE|HUELLA
+IMPULSO REGISTRATO NELLA SESSIONE|PULSE RECORDED IN SESSION|IMPULSION ENREGISTRÉE DANS LA SESSION|PULSO REGISTRADO EN LA SESIÓN
+SCALA|SCALE|ÉCHELLE|ESCALA
+PASSAGGI|CROSSINGS|PASSAGES|CRUCES
+ARCHIVIO|ARCHIVE|ARCHIVES|ARCHIVO
+VERTICI|VERTICES|SOMMETS|VÉRTICES
+ELEMENTI|ELEMENTS|ÉLÉMENTS|ELEMENTOS
+MOSTRA UI|SHOW UI|AFFICHER UI|MOSTRAR UI
+Mostra UI|Show UI|Afficher UI|Mostrar UI
+SPECIMEN / NONE|SPECIMEN / NONE|SPÉCIMEN / AUCUN|ESPÉCIMEN / NINGUNO
+Alter the rules.|Alter the rules.|Modifiez les règles.|Cambia las reglas.
+LIVE PARAMETERS|LIVE PARAMETERS|PARAMÈTRES EN DIRECT|PARÁMETROS EN VIVO
+SOURCE OBSERVATORY|SOURCE OBSERVATORY|OBSERVATOIRE DU CODE|OBSERVATORIO DEL CÓDIGO
+REALITY EDITOR|REALITY EDITOR|ÉDITEUR DE RÉALITÉ|EDITOR DE REALIDAD
+REALITY SIGNATURE|REALITY SIGNATURE|SIGNATURE DE RÉALITÉ|FIRMA DE REALIDAD
+UNIVERSE SIGNATURE|UNIVERSE SIGNATURE|SIGNATURE DE L’UNIVERS|FIRMA DEL UNIVERSO
+PERMANENT COLLECTION /|PERMANENT COLLECTION /|COLLECTION PERMANENTE /|COLECCIÓN PERMANENTE /
+ARCHIVE / LOCATIONS|ARCHIVE / LOCATIONS|ARCHIVES / LIEUX|ARCHIVO / UBICACIONES
+01 / OBSERVATORY|01 / OBSERVATORY|01 / OBSERVATOIRE|01 / OBSERVATORIO
+02 / CONTROL SYSTEM|02 / CONTROL SYSTEM|02 / SYSTÈME DE CONTRÔLE|02 / SISTEMA DE CONTROL
+DIRECTOR / LIVE|DIRECTOR / LIVE|RÉALISATION / DIRECT|DIRECCIÓN / EN VIVO
+TIMELINE|TIMELINE|CHRONOLOGIE|LÍNEA DE TIEMPO
+Lente radiale, modello artistico|Radial lens, artistic model|Lentille radiale, modèle artistique|Lente radial, modelo artístico
+Sistema di Lorenz|Lorenz system|Système de Lorenz|Sistema de Lorenz
+Dominio ricorsivo|Recursive domain|Domaine récursif|Dominio recursivo
+PARTICELLE|PARTICLES|PARTICULES|PARTÍCULAS
+SPIGOLI|EDGES|ARÊTES|ARISTAS
+CELLE|CELLS|CELLULES|CELDAS
+16 VERTICI / 32 SPIGOLI / 8 CELLE|16 VERTICES / 32 EDGES / 8 CELLS|16 SOMMETS / 32 ARÊTES / 8 CELLULES|16 VÉRTICES / 32 ARISTAS / 8 CELDAS
+CANVAS / RIPRISTINO|CANVAS / RECOVERY|CANVAS / RÉCUPÉRATION|CANVAS / RECUPERACIÓN
+BIRTH|BIRTH|NAISSANCE|NACIMIENTO
+DEATH|DEATH|DÉCÈS|MUERTE
+INFO|INFO|INFO|INFO
+PHYSICS|PHYSICS|PHYSIQUE|FÍSICA
+MUSEUM|MUSEUM|MUSÉE|MUSEO
+DREAM|DREAM|RÊVE|SUEÑO
+REALITY|REALITY|RÉALITÉ|REALIDAD
+Archivia esemplare|Archive specimen|Archiver le spécimen|Archivar espécimen
+Conserva nel museo|Keep in museum|Conserver au musée|Conservar en el museo
+Effetti ottici ON|Optical effects ON|Effets optiques activés|Efectos ópticos ON
+Effetti ottici OFF|Optical effects OFF|Effets optiques désactivés|Efectos ópticos OFF
+Infinite Exhibition|Infinite Exhibition|Exposition infinie|Exposición infinita
+Audio OFF|Audio OFF|Audio coupé|Audio OFF
+Audio ON|Audio ON|Audio activé|Audio ON
+Cinema|Cinema|Cinéma|Cine
+Digital Dream|Digital Dream|Rêve numérique|Sueño digital
+Mirror Universe|Mirror Universe|Univers miroir|Universo espejo
+Infinite Descent|Infinite Descent|Descente infinie|Descenso infinito
+Alien Garden|Alien Garden|Jardin extraterrestre|Jardín alienígena

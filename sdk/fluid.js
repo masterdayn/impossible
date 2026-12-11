@@ -1,0 +1,10 @@
+/* IMPOSSIBLE SDK / Fluid — periodic grid, semi-Lagrangian advection + approximate pressure projection */
+(function(root){'use strict';class Fluid{
+constructor(w=112,h=80){this.w=w;this.h=h;this.n=w*h;for(const k of ['u','v','r','g','b','a','c','p','q','div'])this[k]=new Float32Array(this.n)}
+idx(x,y){return ((y%this.h+this.h)%this.h)*this.w+(x%this.w+this.w)%this.w}
+sample(a,x,y){const i=Math.floor(x),j=Math.floor(y),s=x-i,t=y-j;return (a[this.idx(i,j)]*(1-s)+a[this.idx(i+1,j)]*s)*(1-t)+(a[this.idx(i,j+1)]*(1-s)+a[this.idx(i+1,j+1)]*s)*t}
+add(x,y,dx,dy,color,radius=5){x*=this.w;y*=this.h;for(let j=-radius*2;j<=radius*2;j++)for(let i=-radius*2;i<=radius*2;i++){const f=Math.exp(-(i*i+j*j)/(radius*radius)),k=this.idx(Math.floor(x)+i,Math.floor(y)+j);this.u[k]=Math.max(-120,Math.min(120,this.u[k]+dx*f));this.v[k]=Math.max(-120,Math.min(120,this.v[k]+dy*f));for(let l=0;l<3;l++){let a=this[['r','g','b'][l]];a[k]=Math.min(5,a[k]+color[l]*f)}}}
+project(iter=12){const {w,h,u,v,p,q,div}=this;p.fill(0);for(let y=0;y<h;y++)for(let x=0;x<w;x++){let k=y*w+x;div[k]=.5*(u[this.idx(x+1,y)]-u[this.idx(x-1,y)]+v[this.idx(x,y+1)]-v[this.idx(x,y-1)])}let a=p,b=q;for(let t=0;t<iter;t++){for(let y=0;y<h;y++)for(let x=0;x<w;x++){let k=y*w+x;b[k]=(a[this.idx(x-1,y)]+a[this.idx(x+1,y)]+a[this.idx(x,y-1)]+a[this.idx(x,y+1)]-div[k])*.25}[a,b]=[b,a]}for(let y=0;y<h;y++)for(let x=0;x<w;x++){let k=y*w+x;u[k]-=.5*(a[this.idx(x+1,y)]-a[this.idx(x-1,y)]);v[k]-=.5*(a[this.idx(x,y+1)]-a[this.idx(x,y-1)])}}
+step(dt=1/30,decay=.985){dt=Math.max(0,Math.min(.06,dt));const {w,h,u,v,a,c}=this;for(let y=0;y<h;y++)for(let x=0;x<w;x++){let k=y*w+x,px=x-u[k]*dt,py=y-v[k]*dt;a[k]=this.sample(u,px,py)*.994;c[k]=this.sample(v,px,py)*.994}u.set(a);v.set(c);this.project();for(const key of ['r','g','b']){const f=this[key];for(let y=0;y<h;y++)for(let x=0;x<w;x++){let k=y*w+x;a[k]=this.sample(f,x-u[k]*dt,y-v[k]*dt)*decay}f.set(a)}}
+clear(){for(const k of ['u','v','r','g','b'])this[k].fill(0)}
+}root.ImpossibleSDK=root.ImpossibleSDK||{};root.ImpossibleSDK.fluid={Fluid};if(typeof module!=='undefined')module.exports={Fluid};})(globalThis);
