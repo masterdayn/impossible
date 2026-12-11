@@ -5,11 +5,12 @@ import argparse, json, os, re, shutil, subprocess, sys, posixpath
 from xml.etree import ElementTree as ET
 from content import EXPERIMENTS, UI
 ROOT=Path(__file__).resolve().parents[1]
-VERSION='1.0.2'
+VERSION='1.0.3'
 LANGS=('en','it','fr','es')
 LABELS={'en':'English','it':'Italiano','fr':'Français','es':'Español'}
-parser=argparse.ArgumentParser();parser.add_argument('--base-url',default=os.getenv('SITE_URL',''));parser.add_argument('--out',default='dist');parser.add_argument('--repo-url',default=os.getenv('REPO_URL',''));parser.add_argument('--allow-training',action='store_true');args=parser.parse_args()
+parser=argparse.ArgumentParser();parser.add_argument('--base-url',default=os.getenv('SITE_URL',''));parser.add_argument('--out',default='dist');parser.add_argument('--repo-url',default=os.getenv('REPO_URL',''));parser.add_argument('--mirror',action='store_true',help='Build a demo with canonical links to the official base URL and no duplicate sitemap');parser.add_argument('--allow-training',action='store_true');args=parser.parse_args()
 base=args.base_url.rstrip('/')+'/' if args.base_url else ''; repo=args.repo_url.rstrip('/')
+if args.mirror and not base: parser.error('--mirror requires the official --base-url')
 for u in (base,repo):
  if u:
   x=urlparse(u)
@@ -47,7 +48,7 @@ def page(lang,slug=''):
   body=f'<article class="detail"><a class="back" href="{rel(current,path(lang))}">← {E(u[7])}</a><p class="kicker">EXPERIMENT / {list(EXPERIMENTS).index(slug)+1:02d}</p><h1>{E(title)}</h1><p>{E(desc)}</p>{cta}<img src="{rel(current,image)}" alt="{E(title)}" width="1200" height="750" style="height:auto"><h2>{E(u[6])}</h2><p>{E(EXPERIMENTS[slug][lang][2])}</p><p>{E(u[8])}</p></article>'
  else:
   body=f'<section class="hero"><div><p class="kicker">CREATIVE CODING / {VERSION}</p><h1>{E(title)}</h1><p>{E(desc)}</p>{cta}</div><img src="{rel(current,"assets/social.jpg")}" alt="IMPOSSIBLΞ — AURELIA" width="1200" height="630" fetchpriority="high"></section><section><h2>{E(u[3])}</h2><div class="catalog">{cards}</div></section><section class="about"><h2>{E(u[4])}</h2><p>{E(u[5])}</p><p>{E(u[8])}</p></section>'
- footer=f'<footer>IMPOSSIBLΞ / {VERSION} · Danilo Spadaro · <a href="{rel(current,"SDK.md")}">{E(u[9])} (EN)</a>'+(f' · <a href="{E(repo)}">GitHub</a>' if repo else '')+'</footer>'
+ footer=f'<footer>IMPOSSIBLΞ / {VERSION} · Danilo Spadaro · <a href="{rel(current,"SDK.md")}">{E(u[9])} (EN)</a>'+(f' · <a href="{E(repo)}">GitHub</a>' if repo else '')+(f' · <a href="{E(absurl(current))}">Official website ↗</a>' if args.mirror else '')+'</footer>'
  schema=json.dumps(data,ensure_ascii=False).replace('<','\\u003c')
  html=f'<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{E(full)}</title><meta name="description" content="{E(desc)}"><meta name="robots" content="index,follow,max-image-preview:large"><meta name="theme-color" content="#090c12"><meta property="og:type" content="website"><meta property="og:site_name" content="IMPOSSIBLΞ"><meta property="og:title" content="{E(full)}"><meta property="og:description" content="{E(desc)}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{E(full)}"><meta name="twitter:description" content="{E(desc)}">{meta}{alternates}<link rel="stylesheet" href="{rel(current,"assets/site.css")}"><script type="application/ld+json">{schema}</script></head><body><div class="wrap">{header}<main>{body}</main>{footer}</div></body></html>'
  write(current+'index.html',html)
@@ -57,7 +58,7 @@ experience=(ROOT/'index.html').read_text(encoding='utf-8');experience=experience
 shutil.copyfile(ROOT/'SDK.md',out/'SDK.md')
 # Standard crawlers and search discovery; training is a separate choice.
 robots='User-agent: *\nAllow: /\n\nUser-agent: OAI-SearchBot\nAllow: /\n\nUser-agent: GPTBot\n'+('Allow: /' if args.allow_training else 'Disallow: /')+'\n'
-if base:
+if base and not args.mirror:
  robots+='\nSitemap: '+base+'sitemap.xml\n';ns='http://www.sitemaps.org/schemas/sitemap/0.9';alt='http://www.w3.org/1999/xhtml';ET.register_namespace('',ns);ET.register_namespace('xhtml',alt);tree=ET.Element('{'+ns+'}urlset')
  for lang in LANGS:
   for slug in ['',*EXPERIMENTS]:
